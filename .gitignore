@@ -1,0 +1,27 @@
+# Virtual environments
+dl_gpu/
+venv/
+.venv/
+env/
+
+# Dataset (too large for Git)
+new_images/
+
+# Model weights & large binary artifacts
+*.pth
+*.pt
+*.mat
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
